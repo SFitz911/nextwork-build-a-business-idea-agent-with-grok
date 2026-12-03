@@ -1,0 +1,26 @@
+{
+ "title": "Testing a laundry-pickup idea (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "What customers say"
+  },
+  {
+   "say": "Business idea: a laundry pickup service for students in dorms, 15 dollars a bag, 48-hour return. I can't search from here, so here are complaints I collected from friends: 'No time on weekdays', 'Machines always taken', 'Don't trust strangers with my clothes', 'Would pay if it's under 20'. Summarise wants and worries."
+  },
+  {
+   "heading": "Verdict"
+  },
+  {
+   "say": "Give me go, tweak, or skip with three reasons, and what would make you change your mind."
+  },
+  {
+   "heading": "Plan page"
+  },
+  {
+   "say": "Make a single HTML page with the verdict, a launch checklist with tick boxes that stay ticked (use localStorage), and a 'what could change my mind' section. One html code block."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run.",
+ "artifacts": true
+}

@@ -1,0 +1,1 @@
+checkboxes=3 ticked_after_click=true localStorage={} still_ticked_after_reload=false errors=4 [checkboxes is not defined] headings="Laundry Pickup Service Launch Checklist | What Could Change My Mind?"

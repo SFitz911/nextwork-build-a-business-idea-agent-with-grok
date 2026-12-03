@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Pickup Service Launch Checklist</title>
+    <style>
+        .launch-checklist {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+        }
+        .launch-checklist input[type="checkbox"] {
+            display: none;
+        }
+        .launch-checklist label {
+            display: inline-block;
+            width: 100px;
+            margin-right: 10px;
+        }
+        .launch-checklist input[type="checkbox"]:checked + label::before {
+            content: "\2713";
+            color: #008000;
+        }
+        .launch-checklist input[type="checkbox"]:not(:checked) + label::before {
+            content: "\2716";
+            color: #ccc;
+        }
+        .launch-checklist input[type="checkbox"]:not(:checked) + label::before {
+            content: "\2716";
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Laundry Pickup Service Launch Checklist</h1>
+    <div class="launch-checklist">
+        <input type="checkbox" id="market-demand" name="market-demand" value="market-demand" />
+        <label for="market-demand">Market Demand</label>
+        <input type="checkbox" id="initial-costs" name="initial-costs" value="initial-costs" />
+        <label for="initial-costs">Initial Costs</label>
+        <input type="checkbox" id="risk-scaling" name="risk-scaling" value="risk-scaling" />
+        <label for="risk-scaling">Risk of Scaling</label>
+    </div>
+
+    <h2>What Could Change My Mind?</h2>
+    <p>Based on the feedback and research, here are the factors that could change my mind:</p>
+    <ul>
+        <li>Market Research Shows Higher Demand: If market research indicates that students are willing to pay more than $10 per bag, and the service is still profitable.</li>
+        <li>Positive Feedback from Students: If students consistently provide positive feedback about the service, indicating that the price and flexibility are acceptable.</li>
+        <li>Lower Initial Costs: If the service can be set up at a lower cost, making it more feasible to start and scale the business.</li>
+    </ul>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkboxes = document.querySelectorAll('.launch-checklist input[type="checkbox"]');
+            const localStorageKeys = checkboxes.map(checkbox => checkbox.name);
+
+            localStorageKeys.forEach(key => {
+                const isChecked = localStorage.getItem(key) === 'true';
+                checkboxes.find(checkbox => checkbox.name === key).checked = isChecked;
+            });
+        });
+
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                const key = this.name;
+                const isChecked = this.checked;
+                localStorage.setItem(key, isChecked ? 'true' : 'false');
+            });
+        });
+    </script>
+</body>
+</html>
